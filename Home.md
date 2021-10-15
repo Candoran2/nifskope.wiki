@@ -33,7 +33,6 @@ set CONFIGURATION=debug
 
 set QTDIR=C:\Qt\Qt5.13\5.13.0\msvc2017_64
 set "MSBUILD_DIR=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin"
-REM set "CL_PATH=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx64\x64"
 
 set "PATH=%QTDIR%\bin;%PATH%"
 set "PATH=%MSBUILD_DIR%;%PATH%"
